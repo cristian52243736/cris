@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人文摄影</title>
+    <style>
+        body { background: #f0f8ff; }
+        header { background-color: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; top: 0; left: 0; right: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #2c3e50; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { text-decoration: none; color: #555; font-weight: 500; padding: 0.5rem 1rem; border-radius: 5px; transition: all 0.3s; }
+        .nav-links a:hover, .nav-links a.active { background-color: #3498db; color: white; }
+        section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #2c3e50; position: relative; }
+        h2:after { content: ''; display: block; width: 80px; height: 4px; background: #3498db; margin: 10px auto; border-radius: 2px; }
+        .portrait-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .portrait-item { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: all 0.3s; }
+        .portrait-item:hover { box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+        .portrait-item img { width: 100%; height: 300px; object-fit: cover; }
+        .portrait-info { padding: 1.5rem; text-align: center; }
+        .portrait-info h3 { color: #2c3e50; margin-bottom: 0.5rem; }
+        .portrait-info p { color: #7f8c8d; font-style: italic; }
+        footer { background-color: #2c3e50; color: white; text-align: center; padding: 2rem; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📷</div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="landscape.html">风光摄影</a></li>
+                <li><a href="humanity.html" class="active">人文摄影</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section style="margin-top:80px;" id="portrait">
+        <h2>人文摄影</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">人物肖像，街头生活，文化传承，人间烟火</p>
+        <div class="portrait-gallery">
+            <!-- 照片1 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&h=400&fit=crop" alt="街头艺人">
+                <div class="portrait-info">
+                    <h3>街头艺人</h3>
+                    <p>巴黎地铁站的音乐家，沉浸在音乐的世界里</p>
+                </div>
+            </div>
+            <!-- 照片2 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=600&h=400&fit=crop" alt="传统节日">
+                <div class="portrait-info">
+                    <h3>传统节日</h3>
+                    <p>端午节的龙舟比赛，选手们奋力划桨的瞬间</p>
+                </div>
+            </div>
+            <!-- 照片3 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&h=400&fit=crop" alt="纯真笑容">
+                <div class="portrait-info">
+                    <h3>纯真笑容</h3>
+                    <p>柬埔寨儿童的灿烂笑容，眼中闪烁着希望</p>
+                </div>
+            </div>
+            <!-- 照片4 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop" alt="人像肖像">
+                <div class="portrait-info">
+                    <h3>人像肖像</h3>
+                    <p>自然光下的肖像摄影，捕捉真实的情绪</p>
+                </div>
+            </div>
+            <!-- 照片5 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=400&fit=crop" alt="时尚人像">
+                <div class="portrait-info">
+                    <h3>时尚人像</h3>
+                    <p>时尚摄影中的光影运用</p>
+                </div>
+            </div>
+            <!-- 照片6 -->
+            <div class="portrait-item">
+                <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600&h=400&fit=crop" alt="街头生活">
+                <div class="portrait-info">
+                    <h3>街头生活</h3>
+                    <p>城市街头的日常瞬间，真实的生活场景</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 | 人文摄影</p>
+    </footer>
+</body>
+</html>
